@@ -98,5 +98,7 @@
 ## 출처
 
 - 소리: [BigSoundBank](https://bigsoundbank.com) (Joseph SARDIN), CC0 1.0
-- 글꼴: Galmuri11, (c) 2019-2025 Lee Minseo, SIL Open Font License 1.1 ([전문](FONT-LICENSE.txt))
+- 글꼴: Galmuri11, (c) 2019-2025 Lee Minseo, SIL Open Font License 1.1 ([전문](docs/licenses/Galmuri11-OFL.txt))
 - AI로 만든 그림은 목표로 삼은 참고 그림과 펭귄 참고 그림뿐이고, 비교 사진에도 함께 나옵니다.
+
+게임의 권리는 제작자에게 있습니다. 위 라이선스는 적힌 글꼴, 소리, 라이브러리에만 적용됩니다.
